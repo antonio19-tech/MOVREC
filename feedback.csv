@@ -1,0 +1,11 @@
+film,genere,attore,regista,lungo,nuovo,oscar,piace
+quarto_potere,drammatico,orson_welles,orson_welles,0,0,0,1
+quarto_potere,drammatico,orson_welles,orson_welles,0,0,0,0
+le_ali_della_liberta,drammatico,tim_robbins,frank_darabont,1,0,0,1
+le_ali_della_liberta,drammatico,morgan_freeman,frank_darabont,1,0,0,1
+titanic,drammatico,leonardo_dicaprio,james_cameron,1,0,1,0
+titanic,drammatico,kate_winslet,james_cameron,1,0,1,0
+avatar,fantascienza,sam_worthington,james_cameron,1,0,1,0
+avatar,fantascienza,zoe_saldana,james_cameron,1,0,1,0
+interstellar,fantascienza,matthew_mcconaughey,christopher_nolan,1,0,1,0
+interstellar,fantascienza,anne_hathaway,christopher_nolan,1,0,1,0
